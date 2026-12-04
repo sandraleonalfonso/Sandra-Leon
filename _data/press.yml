@@ -1,6 +1,18 @@
 # Press items for the Public engagement page (both languages).
 # note: optional text shown after the title, e.g. co-author. Use note_es for the Spanish page.
+# title_es: optional Spanish title for the Spanish page (otherwise title is used).
 media:
+- outlet: Infobae
+  date: 04/12/2026
+  title: 'Las razones del éxito de las izquierdas territoriales: de Bildu a Adelante Andalucía'
+  url: https://www.infobae.com/espana/agencias/2026/12/04/las-razones-del-exito-de-las-izquierdas-territoriales-de-bildu-a-adelante-andalucia/
+- outlet: The Hankyoreh
+  date: 12/2026
+  title: Interview on the Spanish general election
+  title_es: Entrevista sobre las elecciones generales en España
+  url: https://www.hani.co.kr/arti/international/international_general/1290352.html
+  note: South Korea
+  note_es: Corea del Sur
 - outlet: Dagens Nyheter
   date: 23/11/2026
   title: '”Hela Europas vänsterledare” pressad – försöker skapa ny sorts patriotism'
