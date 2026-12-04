@@ -3,7 +3,8 @@
 {%- for it in include.items %}
 {%- assign outlet = it.outlet -%}{%- if page.lang == "es" and it.outlet_es %}{% assign outlet = it.outlet_es %}{% endif %}
 <p class="press-item"><span class="press-meta"><span class="press-outlet">{{ outlet }}</span> · {{ it.date }}</span>
-{% if it.url %}<a href="{{ it.url }}">{{ it.title }}</a>{% else %}{{ it.title }}{% endif %}
+{%- assign title = it.title -%}{%- if page.lang == "es" and it.title_es %}{% assign title = it.title_es %}{% endif %}
+{% if it.url %}<a href="{{ it.url }}">{{ title }}</a>{% else %}{{ title }}{% endif %}
 {%- assign note = it.note -%}{%- if page.lang == "es" and it.note_es %}{% assign note = it.note_es %}{% endif -%}
 {%- if note %} ({{ note }}){% endif %}</p>
 {%- endfor %}
