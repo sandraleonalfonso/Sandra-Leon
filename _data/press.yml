@@ -2,6 +2,10 @@
 # note: optional text shown after the title, e.g. co-author. Use note_es for the Spanish page.
 # title_es: optional Spanish title for the Spanish page (otherwise title is used).
 media:
+- outlet: Infobae
+  date: 04/12/2026
+  title: 'Las razones del éxito de las izquierdas territoriales: de Bildu a Adelante Andalucía'
+  url: https://www.infobae.com/espana/agencias/2026/12/04/las-razones-del-exito-de-las-izquierdas-territoriales-de-bildu-a-adelante-andalucia/
 - outlet: The Hankyoreh
   date: 12/2026
   title: Interview on the Spanish general election
