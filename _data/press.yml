@@ -2,6 +2,10 @@
 # note: optional text shown after the title, e.g. co-author. Use note_es for the Spanish page.
 # title_es: optional Spanish title for the Spanish page (otherwise title is used).
 media:
+- outlet: El Periódico
+  date: 12/12/2026
+  title: 'La polarización política ya impacta en las relaciones de los jóvenes: "Si una chica se declara feminista en Tinder, paso de ella"'
+  url: https://www.elperiodico.com/es/sociedad/20261212/polarizacion-politica-impacta-relaciones-jovenes-137398621
 - outlet: Infobae
   date: 04/12/2026
   title: 'Las razones del éxito de las izquierdas territoriales: de Bildu a Adelante Andalucía'
