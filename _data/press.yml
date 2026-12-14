@@ -17,6 +17,13 @@ media:
   url: https://www.hani.co.kr/arti/international/international_general/1290352.html
   note: South Korea
   note_es: Corea del Sur
+- outlet: BBC News
+  date: 30/11/2026
+  title: Live interview on the Spanish general election results
+  title_es: Entrevista en directo sobre los resultados de las elecciones generales
+  url: /assets/media/bbc-news-2026-11-30.mp4
+  note: video, live from Madrid
+  note_es: vídeo, en directo desde Madrid
 - outlet: Dagens Nyheter
   date: 23/11/2026
   title: '”Hela Europas vänsterledare” pressad – försöker skapa ny sorts patriotism'
